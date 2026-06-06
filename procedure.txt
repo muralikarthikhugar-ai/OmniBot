@@ -1,0 +1,5 @@
+install ollamma and run it
+run the below commands in cmd
+ollama pull llama3.2:3b
+ollama pull qwen2.5-coder:1.5b
+ollama pull moondream
